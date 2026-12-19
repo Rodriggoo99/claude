@@ -1,5 +1,7 @@
 # Projeto: edição de vídeo do Rodrigo (Viral Wave Agency)
 
+**Renders correm na cloud, nunca no Mac.** O Mac do Rodrigo só guarda as gravações e recebe os MP4: gráficos, composição, cortes 4K e encodes correm no contentor da cloud com `cloud-render/` (ver `cloud-render/README.md`). Ligar ao Mac só para copiar ficheiros (`device_stage_files` / `device_commit_files`).
+
 Sempre que editares um vídeo do Rodrigo, segue **`GUIA-DE-ESTILO-VIDEOS.md`** — é a base aprovada (referência: vídeo "Dizer não a clientes", `videos/Dizer Nao a Clientes/`, e o pipeline em `edit-pipeline/dizer-nao/`).
 
 Resumo obrigatório:

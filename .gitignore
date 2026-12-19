@@ -3,3 +3,6 @@ __pycache__/
 dji.MP4
 _work/
 edit-pipeline/*/*.wav
+cloud-render/node_modules
+_frames/
+cache/
